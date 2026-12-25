@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b14">
+  <meta name="description" content="BobrVPN — инструкции, VLESS-конфигурации и клиенты для подключения.">
+  <title>BobrVPN</title>
+  <link rel="icon" href="bobr-logo-2.png">
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="BobrVPN — главная">
+        <img src="bobr-logo-2.png" alt="Логотип BobrVPN" class="brand-logo">
+        <span>Bobr<span class="accent">VPN</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Открыть меню" aria-expanded="false"
+        aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#subscriptions">Подписки</a>
+        <a href="#apps">Приложения</a>
+        <a href="#instructions">Инструкция</a>
+        <a href="https://t.me/bobrvpn0" target="_blank"
+          rel="noopener noreferrer" class="nav-telegram">
+          Telegram ↗
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="snowfall" id="snowfall" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="eyebrow"><span class="status-dot"></span> BOBRVPN · @bobrvpn0 · ❄</div>
+
+        <img src="bobr-logo-2.png" alt="Бобр BobrVPN" class="hero-logo">
+
+        <h1>Интернет.<br><span class="accent">Твой выбор.</span></h1>
+
+        <p class="hero-description">
+          Конфигурации для разных сетевых условий.
+          Выбери подписку, установи подходящий клиент
+          и следуй простой инструкции.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#subscriptions">
+            Выбрать подписку <span>↓</span>
+          </a>
+          <a class="button button-secondary" href="#apps">
+            Скачать клиент
+          </a>
+        </div>
+
+        <div class="hero-note">
+          <span>BobrVPN 🦫 ❄️</span>
+        </div>
+      </div>
+      <div class="hero-glow"></div>
+    </section>
+
+    <section class="section" id="subscriptions">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-label">01 / SUBSCRIPTIONS</div>
+          <h2>Выбери свою <span class="accent">подписку</span></h2>
+          <p>Два списка конфигураций для разных сценариев подключения.</p>
+        </div>
+
+        <div class="subscription-grid">
+          <article class="subscription-card whitelist-card frost-edge">
+            <div class="subscription-top">
+              <div class="subscription-icon">🏳️</div>
+              <span class="pill">WHITELIST</span>
+            </div>
+            <h3>Обход белых списков</h3>
+            <p>
+              Конфигурации для сетей, где доступ ограничен
+              определённым набором ресурсов.
+            </p>
+            <div class="subscription-url">
+              <span>https://bobrrvpn.neocities.org/whitelist.txt</span>
+              <button class="icon-button copy-button"
+                data-copy="https://bobrrvpn.neocities.org/whitelist.txt"
+                aria-label="Копировать ссылку WhiteList"
+                title="Копировать ссылку">⧉</button>
+            </div>
+            <a class="button button-primary button-full"
+              href="https://bobrrvpn.neocities.org/whitelist.txt"
+              target="_blank" rel="noopener noreferrer">
+              Открыть WhiteList ↗
+            </a>
+          </article>
+
+          <article class="subscription-card blacklist-card frost-edge">
+            <div class="subscription-top">
+              <div class="subscription-icon">🏴</div>
+              <span class="pill pill-blue">BLACKLIST</span>
+            </div>
+            <h3>Обход чёрных списков</h3>
+            <p>
+              Конфигурации для подключения в условиях
+              сетевых блокировок.
+            </p>
+            <div class="subscription-url">
+              <span>https://bobrrvpn.neocities.org/blacklist.txt</span>
+              <button class="icon-button copy-button"
+                data-copy="https://bobrrvpn.neocities.org/blacklist.txt"
+                aria-label="Копировать ссылку BlackList"
+                title="Копировать ссылку">⧉</button>
+            </div>
+            <a class="button button-secondary button-full"
+              href="https://bobrrvpn.neocities.org/blacklist.txt"
+              target="_blank" rel="noopener noreferrer">
+              Открыть BlackList ↗
+            </a>
+          </article>
+        </div>
+
+        <div class="notice">
+          <span class="notice-icon">💡</span>
+          <p>
+            Это ссылки на текстовые списки VLESS-конфигураций.
+            Поддержка импорта по URL зависит от используемого клиента.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="apps">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-label">02 / CLIENTS</div>
+          <h2>Твоё устройство — <span class="accent">твой клиент</span></h2>
+          <p>Ссылки на приложения и официальные страницы загрузки.</p>
+        </div>
+
+        <div class="apps-grid">
+          <article class="app-card frost-edge">
+            <div class="app-icon">🤖</div>
+            <div class="app-platform">ANDROID</div>
+            <h3>v2rayNG</h3>
+            <p>VLESS-Клиент для Android.</p>
+            <a class="button button-secondary button-full"
+              href="https://github.com/2dust/v2rayNG/releases/download/2.3.11/v2rayNG_2.3.11_universal.apk"
+              target="_blank" rel="noopener noreferrer">Скачать</a>
+          </article>
+
+          <article class="app-card frost-edge">
+            <div class="app-icon">🪟</div>
+            <div class="app-platform">WINDOWS · ОФИЦИАЛЬНЫЙ КЛИЕНТ</div>
+            <h3>BobrVPN</h3>
+            <p>Фирменный клиент для Windows с обходом белых и чёрных списков.
+            Просто нажмите на кнопку "Скачать BobrVPN", и это без возни и лёгкий для новичков </p>
+            <a href="https://t.me/bobrvpn0/65" target="_blank" rel="noopener noreferrer" class="button button-primary button-full">
+              Скачать BobrVPN
+            </a>
+          </article>
+
+          <article class="app-card frost-edge">
+            <div class="app-icon">🐧</div>
+            <div class="app-platform">LINUX</div>
+            <h3>v2rayA</h3>
+            <p>Клиент с веб-интерфейсом для Linux.</p>
+            <a class="button button-secondary button-full"
+              href="https://github.com/v2rayA/v2rayA"
+              target="_blank" rel="noopener noreferrer">Открыть проект ↗</a>
+          </article>
+
+          <article class="app-card frost-edge">
+            <div class="app-icon">📱</div>
+            <div class="app-platform">IOS · IPADOS</div>
+            <h3>V2Box</h3>
+            <p>Клиент для iPhone и iPad.</p>
+            <a class="button button-secondary button-full"
+              href="https://apps.apple.com/app/id6446814690"
+              target="_blank" rel="noopener noreferrer">App Store ↗</a>
+          </article>
+
+          <article class="app-card frost-edge">
+            <div class="app-icon">🍏</div>
+            <div class="app-platform">IOS · IPADOS</div>
+            <h3>Streisand</h3>
+            <p>Ещё один клиент для iPhone и iPad</p>
+            <a class="button button-secondary button-full"
+              href="https://apps.apple.com/app/id6450534064"
+              target="_blank" rel="noopener noreferrer">App Store ↗</a>
+          </article>
+
+          <article class="app-card frost-edge">
+            <div class="app-icon">💻</div>
+            <div class="app-platform">MACOS</div>
+            <h3>V2Box</h3>
+            <p>VLESS-Клиент для MACOS</p>
+            <a class="button button-secondary button-full"
+              href="https://apps.apple.com/app/id6446814690"
+              target="_blank" rel="noopener noreferrer">Открыть ↗</a>
+          </article>
+        </div>
+
+        <div class="notice">
+          <span class="notice-icon">🔒</span>
+          <p>
+            Загружай приложения из официальных источников.
+            Доступность приложения и поддерживаемые протоколы
+            могут различаться в зависимости от устройства и региона.
+          </p>
+        </div>
+      </div>
+    </section>
+
+<section id="instructions" class="section section-muted">
+  <div class="container">
+    <div class="section-heading">
+      <div class="section-label">03 / QUICK START</div>
+      <h2>Подключение за 4 шага</h2>
+      <p>Простой порядок запуска для официального клиента на Windows и других устройств.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">01</div>
+        <div>
+          <h3>Установи клиент</h3>
+          <p>Для ПК на Windows скачай официальный <strong>BobrVPN</strong>. Для Android, iOS, macOS или Linux выбери совместимый клиент в блоке выше.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-number">02</div>
+        <div>
+          <h3>Выбери режим или подписку</h3>
+          <p>В <strong>BobrVPN</strong> на Windows просто выбери нужный «РЕЖИМ» (Белый или Чёрный список). На остальных устройствах скопируй URL подписки выше и импортируй его в приложение.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-number">03</div>
+        <div>
+          <h3>Обнови серверы</h3>
+          <p>Нажми кнопку «Обновить серверы» в <strong>BobrVPN</strong> (или «Обновить подписку» в стороннем клиенте), чтобы загрузить актуальный список узлов.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-number">04</div>
+        <div>
+          <h3>Подключись</h3>
+          <p>Нажми «Подключить» (если система попросит разрешение на создание VPN-подключения — разреши его). Если текущий сервер работает медленно — нажми кнопку «Следующий».</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="notice">
+      <span class="notice-icon">💡</span>
+      <p>На Windows клиент <strong>BobrVPN</strong> загружает и обновляет серверы автоматически — копировать текстовые ссылки вручную не нужно.</p>
+    </div>
+  </div>
+</section>
+
+    <section class="section section-muted" id="faq">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-label">04 / FAQ</div>
+          <h2>Частые <span class="accent">вопросы</span></h2>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>Подписка добавлена, но серверов нет</summary>
+            <p>
+              Проверь URL, обнови список и убедись, что клиент
+              поддерживает импорт обычных текстовых VLESS-ссылок.
+            </p>
+          </details>
+
+          <details>
+            <summary>Сервер отображается, но не подключается</summary>
+            <p>
+              Попробуй другой сервер, проверь параметры конфигурации
+              и состояние сети.
+            </p>
+          </details>
+
+          <details>
+            <summary>Где смотреть обновления BobrVPN?</summary>
+            <p>
+              Подписывайся на Telegram-канал
+              <a class="inline-link" href="https://t.me/bobrvpn0"
+                target="_blank" rel="noopener noreferrer">@bobrvpn0</a>.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="community">
+      <div class="container community-card frost-edge">
+        <div class="community-beaver">🦫</div>
+        <div class="section-label">STAY CONNECTED</div>
+        <h2>Оставайся <span class="accent">на связи</span></h2>
+        <p>Новости, обновления и новые конфигурации BobrVPN.</p>
+        <a class="button button-primary"
+          href="https://t.me/bobrvpn0"
+          target="_blank" rel="noopener noreferrer">
+          ✈ Перейти в Telegram
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="garland" aria-hidden="true">
+      <span class="garland-wire"></span>
+      <span class="garland-snow" style="--i:0">❄</span>
+      <span class="garland-snow" style="--i:1">❅</span>
+      <span class="garland-snow" style="--i:2">❆</span>
+      <span class="garland-snow" style="--i:3">❄</span>
+      <span class="garland-snow" style="--i:4">❅</span>
+      <span class="garland-snow" style="--i:5">❆</span>
+      <span class="garland-snow" style="--i:6">❄</span>
+      <span class="garland-snow" style="--i:7">❅</span>
+      <span class="garland-snow" style="--i:8">❆</span>
+      <span class="garland-snow" style="--i:9">❄</span>
+      <span class="garland-snow" style="--i:10">❅</span>
+      <span class="garland-snow" style="--i:11">❆</span>
+      <span class="garland-snow" style="--i:12">❄</span>
+      <span class="garland-snow" style="--i:13">❅</span>
+      <span class="garland-snow" style="--i:14">❆</span>
+      <span class="garland-snow" style="--i:15">❄</span>
+    </div>
+
+    <div class="container footer-content">
+      <a class="brand footer-brand" href="#home">
+        <img src="bobr-logo-2.png" alt="" class="brand-logo">
+        <span>Bobr<span class="accent">VPN</span></span>
+      </a>
+      <p>🦫 BobrVPN | @bobrvpn0</p>
+      <a href="#home" class="back-top">Наверх ↑</a>
+    </div>
+    <div class="footer-bottom">© 2026 BobrVPN · Все права защищены</div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
